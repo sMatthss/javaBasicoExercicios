@@ -1,11 +1,9 @@
-package javaBasico;
-
 import java.util.Scanner;
 
 //Exercício 03 - char
 //Crie a classe Exercicio03. Armazene a letra de uma turma em char e exiba a frase “Turma: X”.
 
-public class Exercicio03 {
+public class Ex03 {
     static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

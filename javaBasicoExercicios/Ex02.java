@@ -1,5 +1,3 @@
-package javaBasico;
-
 import javax.swing.*;
 import java.awt.*;
 
@@ -7,12 +5,12 @@ import java.awt.*;
 //Crie a classe Exercicio02. Declare dois números inteiros e mostre soma, subtração, multiplicação, divisão inteira e
 //resto da divisão.
 
-public class Exercicio02 { //classe
+public class Ex02 { //classe
 
     private final JFrame janelaPrincipal; //janela
     private JTextField campoNumero1, campoNumero2;
 
-    public Exercicio02() { //metodo construtor
+    public Ex02() { //metodo construtor
 
         janelaPrincipal = new JFrame("Exercicio02"); //cria a janela
         janelaPrincipal.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); //define o padrão de fechamento (ao fechar a janela, o JFrame também finaliza)
@@ -66,7 +64,7 @@ public class Exercicio02 { //classe
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(Exercicio02::new);
+        SwingUtilities.invokeLater(Ex02::new);
     }
 }
 

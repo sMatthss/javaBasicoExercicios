@@ -1,18 +1,16 @@
-package javaBasico;
-
 import javax.swing.*;
 import java.awt.*;
 
 //Declare uma variável String para o nome de um aluno, int para a idade, double para a
 //nota e boolean para informar se ele está matriculado. Exiba todos os valores.
 
-public class Exercicio01 { //classe
+public class Ex01 { //classe
 
     private JFrame quadroInformacoesAluno; //janela
     private JTextField campoNome, campoIdade, campoNota; //campos de texto
     private JRadioButton opcaoSim, opcaoNao; // botões radio
 
-    public Exercicio01() { //metodo construtor
+    public Ex01() { //metodo construtor
 
         quadroInformacoesAluno = new JFrame("Informações do Aluno"); //cria a janela
         quadroInformacoesAluno.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE); //define o padrão de fechamento (ao fechar a janela, o JFrame também finaliza)
@@ -94,7 +92,7 @@ public class Exercicio01 { //classe
     }
 
     public static void main(String[] args) {
-        SwingUtilities.invokeLater(Exercicio01::new);
+        SwingUtilities.invokeLater(Ex01::new);
     }
 }
 
